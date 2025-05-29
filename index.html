@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lustra</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .hide-scrollbar {
+    scrollbar-width: none;     
+  }
+</style>
+
+</head>
+<body class="bg-white text-gray-800" style="font-family: 'Poppins', sans-serif;">
+
+  <nav class="bg-white shadow-md sticky top-0 z-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between items-center h-16">
+      <div class="flex-shrink-0 text-2xl font-bold text-[#a56f66]">
+        Lustra
+      </div>
+
+      <div class="hidden md:flex space-x-8 mx-auto">
+        <a href="#home" class="text-gray-700 hover:text-pink-700 font-medium transition">Home</a>
+        <a href="#about" class="text-gray-700 hover:text-pink-700 font-medium transition">About</a>
+        <a href="#products" class="text-gray-700 hover:text-pink-700 font-medium transition">Products</a>
+        <a href="#contact" class="text-gray-700 hover:text-pink-700 font-medium transition">Contact</a>
+      </div>
+
+      
+      <div class="hidden md:flex space-x-4">
+        <a href="#login" class="px-4 py-2 rounded-full border border-[#a56f66] trex hover:bg-[#a56f66]hover:text-white transition font-semibold">
+          Login
+        </a>
+        <a href="#signup" class="px-4 py-2 rounded-full bg-[#a56f66] text-white  font-semibold">
+          Sign Up
+        </a>
+      </div>
+
+     
+      <div class="md:hidden">
+        <button id="menu-btn" class="text-pink-600 focus:outline-none">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor"
+            viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div id="mobile-menu" class="md:hidden hidden px-4 pb-4 space-y-2 text-center">
+    <a href="#home" class="block hover:text-pink-600">Home</a>
+    <a href="#about" class="block hover:text-pink-600">About</a>
+    <a href="#products" class="block hover:text-pink-600">Products</a>
+    <a href="#contact" class="block hover:text-pink-600">Contact</a>
+    <a href="#login" class="block hover:text-pink-600">Login</a>
+    <a href="#signup" class="block hover:text-pink-600">Sign Up</a>
+  </div>
+</nav>
+
+  <section class="bg-[#e0c7c0] px-6 md:px-16 py-16" id="home">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-12">
+      <div class="flex-1 text-center md:text-left">
+        <h1 class="text-4xl md:text-5xl font-bold text-600 mb-4">Welcome to Lustra</h1>
+        <p class="text-gray-700 text-lg mb-6 mt-9">Discover your natural glow with our handcrafted cosmetic line.  We’re all about that fresh, glowing skin. Lustra brings you clean beauty made with love </p>
+        <a href="#products" class="inline-block bg-600 hover:bg-pink-700 text-white font-semibold py-3 px-6 rounded-full transition duration-300" style="background-color: #a16150;">Shop Now</a>
+      </div>
+      <div class="flex-1">
+        <img src="images/beauty.png" alt="Cosmetics model" class="w-full max-w-md mx-auto md:mx-0 rounded-xl shadow-md object-cover">
+      </div>
+    </div>
+  </section>
+
+  <section id="products" class="bg-white py-20 px-6 md:px-16">
+  <div class="max-w-7xl mx-auto text-center mb-12">
+    <h2 class="text-4xl font-bold mb-4" style="color: #a56f66;">Our Products</h2>
+    <p class="text-lg text-gray-600">Swipe through our clean beauty picks</p>
+  </div>
+
+  <div class="relative">
+    <!-- Left Arrow -->
+    <button id="prevBtn" class="absolute left-0 top-1/2 -translate-y-1/2 bg-[#a56f66] text-white p-2 rounded-full shadow-md z-10">
+      &#8592;
+    </button>
+
+    <!-- Carousel Container -->
+    <div id="carousel" class="flex overflow-x-auto scroll-smooth gap-6 no-scrollbar px-2 hide-scrollbar">
+      <!-- Product Card 1 -->
+      <div class="min-w-[250px] flex-shrink-0 bg-[#f8eae5] p-6 rounded-xl shadow-md">
+        <img src="images/lipgloss.jpg" alt="Lip Balm" class="w-full h-48 object-cover rounded-md mb-4">
+        <h3 class="text-xl font-semibold mb-2" style="color: #a56f66;">Silky Smooth Lip Balm</h3>
+        <p class="text-gray-700 mb-4">$12.00</p>
+        <a href="#" class="inline-block  text-white px-4 py-2 rounded-full hover:bg-pink-700 transition" style="background-color: #a16150;">Shop</a>
+      </div>
+
+      <!-- Product Card 2 -->
+      <div class="min-w-[250px] flex-shrink-0 bg-[#f8eae5] p-6 rounded-xl shadow-md">
+        <img src="images/products1.jpg" alt="Glow Serum" class="w-full h-48 object-cover rounded-md mb-4">
+        <h3 class="text-xl font-semibold mb-2" style="color: #a56f66;">Glow Boost Serum</h3>
+        <p class="text-gray-700 mb-4">$18.00</p>
+        <a href="#" class="inline-block  text-white px-4 py-2 rounded-full hover:bg-pink-700 transition" style="background-color: #a16150;">Shop</a>
+      </div>
+
+      <!-- Product Card 3 -->
+      <div class="min-w-[250px] flex-shrink-0 bg-[#f8eae5] p-6 rounded-xl shadow-md justify-center align-items-center">
+        <img src="images/oil.jpg" alt="Body Butter" class="w-full h-48 object-cover rounded-md mb-4">
+        <h3 class="text-xl font-semibold mb-2" style="color: #a56f66;">Coconut Body Butter</h3>
+        <p class="text-gray-700 mb-4">$20.00</p>
+        <a href="#" class="inline-block  text-white px-4 py-2 rounded-full hover:bg-pink-700 transition" style="background-color: #a16150;">Shop</a>
+      </div>
+
+     <!-- Product Card 4 -->
+<div class="min-w-[250px] flex-shrink-0 bg-[#f8eae5] p-6 rounded-xl shadow-md">
+  <img src="images/clay.jpg" alt="Clay Mask" class="w-full h-48 object-cover rounded-md mb-4">
+  <h3 class="text-xl font-semibold mb-2" style="color: #a56f66;">Rose Clay Mask</h3>
+  <p class="text-gray-700 mb-4">$15.00</p>
+  <a href="#" class="inline-block  text-white px-4 py-2 rounded-full hover:bg-pink-700 transition" style="background-color: #a16150;">Shop</a>
+</div>
+
+<!-- Product Card 5 -->
+<div class="min-w-[250px] flex-shrink-0 bg-[#f8eae5] p-6 rounded-xl shadow-md">
+  <img src="images/facemist.jpg" alt="Face Mist" class="w-full h-48 object-cover rounded-md mb-4">
+  <h3 class="text-xl font-semibold mb-2" style="color: #a56f66;">Hydrating Face Mist</h3>
+  <p class="text-gray-700 mb-4">$10.00</p>
+  <a href="#" class="inline-block  text-white px-4 py-2 rounded-full hover:bg-pink-700 transition" style="background-color: #a16150;">Shop</a>
+</div>
+
+<!-- Product Card 6 -->
+<div class="min-w-[250px] flex-shrink-0 bg-[#f8eae5] p-6 rounded-xl shadow-md">
+  <img src="images/pacifica.jpg" alt="Scented Oil" class="w-full h-48 object-cover rounded-md mb-4">
+  <h3 class="text-xl font-semibold mb-2" style="color: #a56f66;">Lavender Scented Oil</h3>
+  <p class="text-gray-700 mb-4">$8.50</p>
+  <a href="#" class="inline-block  text-white px-4 py-2 rounded-full hover:bg-pink-700 transition" style="background-color: #a16150;">Shop</a>
+</div>
+
+    </div>
+    <button id="nextBtn" class="absolute right-0 top-1/2 -translate-y-1/2 bg-[#a56f66] text-white p-2 rounded-full shadow-md z-10">
+      &#8594;
+    </button>
+  </div>
+</section>
+
+<section id="about" class="bg-[#f8eae5] px-6 md:px-16 py-20 font-poppins">
+  <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-12">
+    
+    <!-- Image -->
+    <div class="flex-1">
+      <img src="images/ourstory.png" alt="Lustra Team" class="rounded-xl shadow-md w-full h-auto object-cover " style="width: 70%;">
+    </div>
+
+    <!-- Text -->
+    <div class="flex-1 text-center md:text-left">
+      <h2 class="text-4xl md:text-5xl font-bold mb-4" style="color: #a56f66;">Our Story</h2>
+      <p class="text-gray-700 text-lg mb-6">
+        At Lustra, we believe beauty begins with self-care and simplicity. What started as a passion for natural skincare turned into a mission to craft cosmetics that feel like home — gentle, real, and radiantly you.
+      </p>
+      <p class="text-gray-700 text-lg mb-6">
+        Each product is made with love, purpose, and ingredients your skin will thank you for. From our small studio to your daily routine. Lustra is here to make you glow with confidence, naturally.
+      </p>
+      <a href="#contact" class="inline-block hover:bg-pink-700 text-white font-semibold py-3 px-6 rounded-full transition duration-300" style="background-color: #a16150;">Contact Us</a>
+    </div>
+
+  </div>
+</section>
+
+<section id="services" class="bg-white px-6 md:px-16 py-20 font-poppins">
+  <div class="max-w-7xl mx-auto text-center mb-12">
+    <h2 class="text-4xl font-bold mb-4" style="color: #a56f66;">Our Services</h2>
+    <p class="text-gray-700 max-w-2xl mx-auto">
+      We’re here to pamper you with products and experiences designed to bring out your natural beauty.
+    </p>
+  </div>
+
+  <div class="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-12 text-center">
+    
+    <!-- Service 1 -->
+    <div class="p-6 rounded-xl shadow-md bg-[#f8eae5]">
+      <svg xmlns="http://www.w3.org/2000/svg" class="mx-auto mb-4 h-12 w-12 text-pink-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.1 0-2 .9-2 2v4h4v-4c0-1.1-.9-2-2-2z" />
+        <path stroke-linecap="round" stroke-linejoin="round" d="M12 14v2" />
+      </svg>
+      <h3 class="text-xl font-semibold mb-2" style="color: #a56f66;">Custom Skincare</h3>
+      <p class="text-gray-700">Tailored products made just for your unique skin needs.</p>
+    </div>
+
+    <!-- Service 2 -->
+    <div class="p-6 rounded-xl shadow-md bg-[#f8eae5]">
+      <svg xmlns="http://www.w3.org/2000/svg" class="mx-auto mb-4 h-12 w-12 text-pink-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M8 12l2 2 4-4" />
+        <path stroke-linecap="round" stroke-linejoin="round" d="M12 2a10 10 0 100 20 10 10 0 000-20z" />
+      </svg>
+      <h3 class="text-xl font-semibold mb-2" style="color: #a56f66;">Natural Ingredients</h3>
+      <p class="text-gray-700">We use only pure, sustainably sourced ingredients for every product.</p>
+    </div>
+
+    <!-- Service 3 -->
+    <div class="p-6 rounded-xl shadow-md bg-[#f8eae5]">
+      <svg xmlns="http://www.w3.org/2000/svg" class="mx-auto mb-4 h-12 w-12 text-pink-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v16h16" />
+        <path stroke-linecap="round" stroke-linejoin="round" d="M4 12h16" />
+      </svg>
+      <h3 class="text-xl font-semibold mb-2" style="color: #a56f66;">Free Shipping</h3>
+      <p class="text-gray-700">Enjoy free shipping on orders over $50, right to your door.</p>
+    </div>
+
+  </div>
+</section>
+<footer class="text-center text-white py-4" style="background-color: #a56f66;">
+  <div class="container text-center text-white py-4">
+    <p>&copy; 2023 Lustra. All rights reserved.</p>
+    <p>Follow us on:
+      <a href="#" class="text-white"><i class="bi bi-facebook"></i></a>
+      <a href="#" class="text-white"> <i class="bi bi-linkedin"></i></a>
+      <a href="#" class="text-white"><i class="bi bi-instagram"></i></a> 
+    </p>   
+  </div>
+</footer>
+
+
+ 
+  <script>
+    const btn = document.getElementById('menu-btn');
+    const menu = document.getElementById('mobile-menu');
+    btn.addEventListener('click', () => {
+      menu.classList.toggle('hidden');
+    });
+const carousel = document.getElementById('carousel');
+  const nextBtn = document.getElementById('nextBtn');
+  const prevBtn = document.getElementById('prevBtn');
+
+  nextBtn.addEventListener('click', () => {
+    carousel.scrollBy({ left: 300, behavior: 'smooth' });
+  });
+
+  prevBtn.addEventListener('click', () => {
+    carousel.scrollBy({ left: -300, behavior: 'smooth' });
+  });
+
+  </script>
+
+</body>
+</html>
